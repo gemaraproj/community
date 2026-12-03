@@ -1,0 +1,79 @@
+name: "Community Demo Proposal"
+description: "Propose a cross-cutting community demo that showcases an implementation of the Gemara project."
+title: "[Demo Proposal]: "
+labels: ["demo-proposal", "community-demo-proposal"]
+body:
+  - type: input
+    id: proposal-title
+    attributes:
+      label: Demo Title
+      description: A concise title for the proposed demo.
+      placeholder: "e.g., Gemara adoption from the Security Slam at Acme Corp - case study"
+    validations:
+      required: true
+  - type: dropdown
+    id: demo-preparation
+    attributes:
+      label: Demo Preparation
+      description: Have you already discussed the demo with the Gemara maintainers or community?
+      options:
+        - "Yes, I have discussed it with the maintainers."
+        - "No, I have not discussed it with the maintainers."
+    validations:
+      required: true
+  - type: dropdown
+    id: date-preference
+    attributes:
+      label: Demo Date Preference
+      description: When would you like to present this demo?
+      options:
+        - "I have a specific date in mind (please specify below)."
+        - "I am flexible and can present on any date."
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Demo Description
+      description: >
+        Describe the proposed demo, its target audience, and key topics
+        it will cover.
+      placeholder: "What is this demo about and who is it for?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: content-type
+    attributes:
+      label: Demo Type
+      description: What type of demo are you proposing?
+      options:
+        - "Demo related to a Blog Post (e.g., OpenSSF Blog)"
+        - "Demo of Gemara adoption at a company/within an organization (case study)"
+        - "Demo of Gemara artifacts created for use within an open source project"
+        - "Demo of Gemara tooling integrated into an Open Source Project"
+        - "Other (describe below)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: collaboration-needs
+    attributes:
+      label: Collaboration Needs
+      description: >
+        Optional. Describe what kind of maintainer insights, review, or
+        collaboration you need for this demo.
+      placeholder: "e.g., Need a maintainer to review technical accuracy"
+    validations:
+      required: false
+
+  - type: textarea
+    id: demo-materials
+    attributes:
+      label: Demo Materials
+      description: >
+        Optional. Links to or descriptions of demo materials, blogs, or other resources that could be
+        featured on the project website.
+      placeholder: "e.g., https://example.com/demo-video or attach files"
+    validations:
+      required: false
